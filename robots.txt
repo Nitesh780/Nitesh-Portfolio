@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: TODO_ADD_YOUR_WEBSITE_URL/sitemap.xml

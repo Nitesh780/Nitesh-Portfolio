@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Nitesh Kumawat | Full-Stack Developer & AI Engineer</title>
+  <meta name="title" content="Nitesh Kumawat | Full-Stack Developer & AI Engineer">
+  <meta name="description" content="Portfolio of Nitesh Kumawat — B.Tech CS & Business student at IIIT Lucknow. Expert in C++, Python, React, Next.js, Web3, and AI/ML. LeetCode Knight (Top 5% globally).">
+  <meta name="keywords" content="Nitesh Kumawat, Full Stack Developer, AI Engineer, IIIT Lucknow, React, Next.js, Python, C++, LeetCode Knight, Blockchain, Solidity">
+  <meta name="author" content="Nitesh Kumawat">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="<!-- TODO: Add your website URL -->">
+  <meta property="og:title" content="Nitesh Kumawat | Full-Stack Developer & AI Engineer">
+  <meta property="og:description" content="CS & Business student at IIIT Lucknow. Building intelligent full-stack systems, Web3 solutions, and AI-powered applications. LeetCode Knight.">
+  <meta property="og:image" content="<!-- TODO: Add OG image URL -->">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="<!-- TODO: Add your website URL -->">
+  <meta property="twitter:title" content="Nitesh Kumawat | Full-Stack Developer & AI Engineer">
+  <meta property="twitter:description" content="CS & Business student at IIIT Lucknow. LeetCode Knight, Web3 builder, AI enthusiast.">
+  <meta property="twitter:image" content="<!-- TODO: Add Twitter card image URL -->">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="<!-- TODO: Add favicon path -->">
+  <link rel="apple-touch-icon" href="<!-- TODO: Add apple touch icon -->">
+
+  <!-- Google Fonts: Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS — Animate On Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Portfolio CSS -->
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+
+<body>
+
+  <!-- ─── CURSOR ─────────────────────────────────────────── -->
+  <div class="cursor-dot"  id="cursor-dot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ─── SCROLL PROGRESS ────────────────────────────────── -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ─── LOADER ─────────────────────────────────────────── -->
+  <div id="loader" role="status" aria-label="Loading portfolio">
+    <div class="loader-inner">
+      <div class="loader-logo">NK</div>
+      <div class="loader-track">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────────── -->
+  <nav class="navbar" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#home" class="nav-brand" aria-label="Nitesh Kumawat - Home">NK<span class="dot">.</span></a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="#home"        class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about"       class="nav-link"        role="menuitem">About</a></li>
+        <li role="none"><a href="#education"   class="nav-link"        role="menuitem">Education</a></li>
+        <li role="none"><a href="#skills"      class="nav-link"        role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects"    class="nav-link"        role="menuitem">Projects</a></li>
+        <li role="none"><a href="#cp"          class="nav-link"        role="menuitem">CP</a></li>
+        <li role="none"><a href="#achievements"class="nav-link"        role="menuitem">Achievements</a></li>
+        <li role="none"><a href="#contact"     class="nav-link"        role="menuitem">Contact</a></li>
+        <!-- TODO: Replace with your actual resume PDF link -->
+        <li role="none"><a href="#" class="nav-resume-btn" download role="menuitem">Resume</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="home" class="hero" aria-label="Hero section">
+    <!-- Decorative blobs -->
+    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <!-- Left: Content -->
+      <div class="hero-content">
+        <div class="hero-available" data-aos="fade-down" data-aos-delay="100">
+          <span class="available-pulse" aria-hidden="true"></span>
+          Open to internship &amp; project opportunities
+        </div>
+
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+          Hi, I'm <span class="gradient-text">Nitesh Kumawat</span>
+        </h1>
+
+        <div class="hero-typed-row" data-aos="fade-up" data-aos-delay="300" aria-label="I build full-stack applications and more">
+          <span class="typed-prefix">I build </span>
+          <span class="typed-text" id="typed-text" aria-live="polite"></span>
+          <span class="typed-cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-bio" data-aos="fade-up" data-aos-delay="400">
+          CS &amp; Business student at <strong>IIIT Lucknow</strong> passionate about crafting
+          intelligent, scalable systems. <strong>Knight on LeetCode</strong> (top 5% globally),
+          Ethereum developer, and AI enthusiast turning complex problems into elegant solutions.
+        </p>
+
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-code" aria-hidden="true"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Get In Touch
+          </a>
+          <!-- TODO: Replace href with your actual resume PDF link -->
+          <a href="#" class="btn btn-ghost" download>
+            <i class="fas fa-download" aria-hidden="true"></i> Resume
+          </a>
+        </div>
+
+        <div class="hero-socials" data-aos="fade-up" data-aos-delay="600">
+          <!-- TODO: Replace with your actual GitHub URL -->
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub profile" title="GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          <!-- TODO: Replace with your actual LinkedIn URL -->
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn profile" title="LinkedIn">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <!-- TODO: Replace with your actual LeetCode profile URL -->
+          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LeetCode profile" title="LeetCode — Knight">
+            <i class="fas fa-code" aria-hidden="true"></i>
+          </a>
+          <!-- TODO: Replace with your actual Codeforces profile URL -->
+          <a href="https://codeforces.com/profile/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Codeforces profile" title="Codeforces — Pupil">
+            <i class="fas fa-terminal" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:niteshkumawat2909@gmail.com" class="hero-social-link" aria-label="Email Nitesh" title="Email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Avatar + Stats -->
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
+        <div class="avatar-ring-wrap" aria-hidden="true">
+          <div class="avatar-ring">
+            <div class="avatar-ring-inner">
+              <img src="images/nitesh_about_me.jpeg" alt="Nitesh Kumawat" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stat-chips">
+          <div class="stat-chip" data-aos="zoom-in" data-aos-delay="600">
+            <span class="stat-chip-num">1200+</span>
+            <span class="stat-chip-label">Problems Solved</span>
+          </div>
+          <div class="stat-chip" data-aos="zoom-in" data-aos-delay="700">
+            <span class="stat-chip-num">Top 5%</span>
+            <span class="stat-chip-label">LeetCode Global</span>
+          </div>
+          <div class="stat-chip" data-aos="zoom-in" data-aos-delay="800">
+            <span class="stat-chip-num">#144</span>
+            <span class="stat-chip-label">CodeChef Global</span>
+          </div>
+        </div>
+      </div>
+    </div><!-- /container -->
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       ABOUT SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="about" class="section about-section" aria-label="About Me">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Text + Details -->
+        <div class="about-text" data-aos="fade-right">
+          <p>
+            I'm a <strong>Computer Science &amp; Business</strong> undergraduate at <strong>IIIT Lucknow</strong>
+            (Batch 2024–2028), maintaining a CGPA of <strong>7.61/10</strong>. I blend deep technical
+            expertise with business thinking to build systems that are both powerful and practical.
+          </p>
+          <p>
+            My work spans <strong>full-stack development</strong>, <strong>blockchain/Web3</strong>,
+            and <strong>AI/ML</strong> — from microservices architectures to decentralized applications
+            on Ethereum. I'm driven by the challenge of turning complex problems into elegant, scalable solutions.
+          </p>
+          <p>
+            Beyond code, I lead ML workshops at IIIT's technical society and compete actively in programming
+            contests, holding a <strong>Knight rank on LeetCode</strong> (top 5% globally) and representing
+            strong algorithmic skills on Codeforces and CodeChef.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-row">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">Degree</span>
+                <span class="detail-val">B.Tech Computer Science &amp; Business</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <i class="fas fa-university" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">Institute</span>
+                <span class="detail-val">IIIT Lucknow</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">CGPA</span>
+                <span class="detail-val">7.61 / 10</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">Batch</span>
+                <span class="detail-val">2024 – 2028</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">Email</span>
+                <span class="detail-val">niteshkumawat2909@gmail.com</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              <div>
+                <span class="detail-lbl">Phone</span>
+                <span class="detail-val">+91-9119198451</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <!-- TODO: Replace href with your actual resume PDF link -->
+            <a href="#" class="btn btn-primary" download>
+              <i class="fas fa-download" aria-hidden="true"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Info Cards -->
+        <div class="about-cards" data-aos="fade-left">
+          <div class="info-card glass-card">
+            <div class="info-card-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+            <h3>Full-Stack Dev</h3>
+            <p>Building scalable web apps with React, Next.js, Node.js, and microservices architectures using TypeScript.</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-card-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+            <h3>AI &amp; ML</h3>
+            <p>Developing intelligent systems with TensorFlow, PyTorch, LLMs, NLP, and computer vision pipelines.</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-card-icon"><i class="fab fa-ethereum" aria-hidden="true"></i></div>
+            <h3>Web3 &amp; Blockchain</h3>
+            <p>Writing Solidity smart contracts, building NFT platforms, and integrating MetaMask via ethers.js.</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-card-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+            <h3>Competitive Programmer</h3>
+            <p>LeetCode Knight (top 5%), Pupil on Codeforces, 3-Star CodeChef. 1200+ problems, 400+ active days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       EDUCATION SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="education" class="section" aria-label="Education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+      </div>
+
+      <div class="education-timeline" data-aos="fade-up" data-aos-delay="150">
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card glass-card">
+            <div class="tl-head">
+              <div>
+                <h3>Bachelor of Technology</h3>
+                <h4>Computer Science &amp; Business</h4>
+              </div>
+              <span class="tl-date">2024 – 2028</span>
+            </div>
+            <div class="tl-org">
+              <i class="fas fa-university" aria-hidden="true"></i>
+              Indian Institute of Information Technology, Lucknow — India
+            </div>
+            <span class="tl-cgpa">CGPA: 7.61 / 10</span>
+            <p class="coursework-heading">Relevant Coursework</p>
+            <div class="course-tags">
+              <span>Object-Oriented Programming</span>
+              <span>Data Structures &amp; Algorithms</span>
+              <span>Database Management System</span>
+              <span>Design &amp; Analysis of Algorithms</span>
+              <span>Theory of Automata</span>
+              <span>Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SKILLS SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="skills" class="section skills-section" aria-label="Technical Skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Languages -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag expert">C++ <sup>Expert</sup></span>
+            <span class="skill-tag expert">Python <sup>Expert</sup></span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Solidity</span>
+          </div>
+        </div>
+
+        <!-- Frameworks & Web -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="130">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+            <h3>Frameworks &amp; Web</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Bootstrap</span>
+          </div>
+        </div>
+
+        <!-- Backend & Databases -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+            <h3>Backend &amp; Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Redis</span>
+          </div>
+        </div>
+
+        <!-- ML / Data Science -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="230">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+            <h3>ML / Data Science</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Seaborn</span>
+            <span class="skill-tag">OpenCV</span>
+          </div>
+        </div>
+
+        <!-- Artificial Intelligence -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="280">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+            <h3>Artificial Intelligence</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">NLP</span>
+            <span class="skill-tag">Transformers</span>
+            <span class="skill-tag">BERT</span>
+            <span class="skill-tag">GPT</span>
+            <span class="skill-tag">LLM</span>
+            <span class="skill-tag">LSTM</span>
+          </div>
+        </div>
+
+        <!-- Core CS -->
+        <div class="skill-cat glass-card" data-aos="fade-up" data-aos-delay="330">
+          <div class="skill-cat-hd">
+            <div class="skill-cat-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+            <h3>Core CS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Algorithms</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">System Design</span>
+            <span class="skill-tag">Theory of Automata</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       PROJECTS SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="projects" class="section" aria-label="Projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">End-to-end projects spanning full-stack web, Web3, and AI/ML domains.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Decide-AI -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+            <div class="project-action-links">
+              <!-- TODO: Replace with actual Decide-AI GitHub URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Decide-AI GitHub Repository">
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <!-- TODO: Replace with actual Decide-AI live demo URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Decide-AI Live Demo">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Decide-AI</h3>
+          <p class="project-tagline">Intent-driven AI tool discovery platform</p>
+          <p class="project-desc">
+            Built an intent-driven AI tool discovery platform enabling users to identify and compare
+            AI solutions through guided recommendation flows, aligned with enterprise AI/ML integration
+            initiatives. Engineered a scalable microservices architecture with API Gateway routing across
+            independent auth, analytics, and recommendation services. Optimized data access with MongoDB
+            and Redis caching; enforced Clerk-based auth with RBAC; managed monorepo via Turbo and PNPM.
+          </p>
+          <div class="project-stack">
+            <span>TypeScript</span>
+            <span>Next.js</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Redis</span>
+            <span>Microservices</span>
+          </div>
+        </article>
+
+        <!-- Project 2: ChainPass -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="project-top">
+            <div class="project-icon"><i class="fab fa-ethereum" aria-hidden="true"></i></div>
+            <div class="project-action-links">
+              <!-- TODO: Replace with actual ChainPass GitHub URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="ChainPass GitHub Repository">
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <!-- TODO: Replace with actual ChainPass demo URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="ChainPass Live Demo">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">ChainPass</h3>
+          <p class="project-tagline">Decentralized NFT-based ticketing on Ethereum</p>
+          <p class="project-desc">
+            Built a decentralized NFT-based ticketing and access control platform on Ethereum, demonstrating
+            design of distributed, trustless systems with immutable on-chain state management. Developed
+            Solidity smart contracts for tier-based pricing (General/Premium/VIP) with on-chain ownership
+            verification; integrated MetaMask wallet connectivity and responsive Web3 UI via ethers.js.
+          </p>
+          <div class="project-stack">
+            <span>Solidity</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>ethers.js</span>
+            <span>Tailwind CSS</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Smart Traffic Management -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-traffic-light" aria-hidden="true"></i></div>
+            <div class="project-action-links">
+              <!-- TODO: Replace with actual Smart Traffic GitHub URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Smart Traffic Management GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <!-- TODO: Replace with actual Smart Traffic demo URL -->
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Smart Traffic Management Demo">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Smart Traffic Management</h3>
+          <p class="project-tagline">AI-powered real-time hazard &amp; incident detection</p>
+          <p class="project-desc">
+            Designed an AI-powered traffic monitoring system employing deep learning algorithms for
+            real-time detection of hazardous situations, accidents, and security threats — contributing
+            to safer urban environments for 50,000+ daily commuters. Implemented real-time face recognition
+            (OpenCV) and incident detection (LLM + Flask API), processing 500+ frames/sec for continuous
+            security monitoring.
+          </p>
+          <div class="project-stack">
+            <span>Computer Vision</span>
+            <span>LLM</span>
+            <span>Flask</span>
+            <span>OpenCV</span>
+            <span>Python</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+
+      <div class="projects-cta" data-aos="fade-up">
+        <p>Want to see more of my work?</p>
+        <!-- TODO: Replace with your actual GitHub URL -->
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <i class="fab fa-github" aria-hidden="true"></i> View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       COMPETITIVE PROGRAMMING SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="cp" class="section cp-section" aria-label="Competitive Programming">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Problem Solving</span>
+        <h2 class="section-title">Competitive <span class="gradient-text">Programming</span></h2>
+        <p class="section-desc">1200+ problems solved across platforms, 400+ active days on Codolio.</p>
+      </div>
+
+      <div class="cp-grid">
+
+        <!-- LeetCode -->
+        <div class="cp-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="cp-logo lc" aria-label="LeetCode">LC</div>
+          <h3>LeetCode</h3>
+          <span class="cp-rank-badge knight">&#x1F3C6; Knight</span>
+          <p>Rated in top 5% globally — demonstrating consistent excellence in algorithmic problem-solving and complex logic implementation.</p>
+          <div class="cp-nums">
+            <div>
+              <span class="cp-num-val">1200+</span>
+              <span class="cp-num-lbl">Problems</span>
+            </div>
+            <div>
+              <span class="cp-num-val">Top 5%</span>
+              <span class="cp-num-lbl">Global</span>
+            </div>
+          </div>
+          <!-- TODO: Replace with your actual LeetCode profile URL -->
+          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="View LeetCode Profile">
+            View Profile
+          </a>
+        </div>
+
+        <!-- Codeforces -->
+        <div class="cp-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="cp-logo cf" aria-label="Codeforces">CF</div>
+          <h3>Codeforces</h3>
+          <span class="cp-rank-badge pupil">&#x1F331; Pupil</span>
+          <p>Strong algorithmic skills demonstrated through competitive rounds. Consistently solving div. 2 and div. 3 problems.</p>
+          <div class="cp-nums">
+            <div>
+              <span class="cp-num-val">Pupil</span>
+              <span class="cp-num-lbl">Rating</span>
+            </div>
+            <div>
+              <span class="cp-num-val">Active</span>
+              <span class="cp-num-lbl">Competitor</span>
+            </div>
+          </div>
+          <!-- TODO: Replace with your actual Codeforces profile URL -->
+          <a href="https://codeforces.com/profile/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="View Codeforces Profile">
+            View Profile
+          </a>
+        </div>
+
+        <!-- CodeChef -->
+        <div class="cp-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="cp-logo cc" aria-label="CodeChef">CC</div>
+          <h3>CodeChef</h3>
+          <span class="cp-rank-badge star3">&#x2B50;&#x2B50;&#x2B50; 3-Star</span>
+          <p>Global Rank 144 out of 2,000+ participants in CodeChef Starters 202 — showcasing consistent competitive performance.</p>
+          <div class="cp-nums">
+            <div>
+              <span class="cp-num-val">3&#x2605;</span>
+              <span class="cp-num-lbl">Rating</span>
+            </div>
+            <div>
+              <span class="cp-num-val">#144</span>
+              <span class="cp-num-lbl">Global Rank</span>
+            </div>
+          </div>
+          <!-- TODO: Replace with your actual CodeChef profile URL -->
+          <a href="https://www.codechef.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="View CodeChef Profile">
+            View Profile
+          </a>
+        </div>
+
+      </div><!-- /cp-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       ACHIEVEMENTS SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="achievements" class="section" aria-label="Achievements and Awards">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Awards</span></h2>
+      </div>
+
+      <div class="achieve-grid">
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="60">
+          <div class="achieve-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+          <div>
+            <h3>Hack-o-Fiesta v6.1 Winner</h3>
+            <p>Won best project award in the Gen-Layer track at Hack-o-Fiesta v6.1, competing against top student developers.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="110">
+          <div class="achieve-icon"><i class="fas fa-medal" aria-hidden="true"></i></div>
+          <div>
+            <h3>1st Runner Up — Kaggle Cup, IIIT Lucknow</h3>
+            <p>Won 1st Runner Up at the Kaggle Cup, Equinox Fest, IIIT Lucknow — ML Data Competition, March 2025.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="achieve-icon"><i class="fas fa-chess-knight" aria-hidden="true"></i></div>
+          <div>
+            <h3>LeetCode Knight — Top 5% Globally</h3>
+            <p>Rated in the top 5% globally with the Knight title on LeetCode, demonstrating complex logic implementation and algorithmic mastery.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="210">
+          <div class="achieve-icon"><i class="fas fa-list-ol" aria-hidden="true"></i></div>
+          <div>
+            <h3>Global Rank #144 — CodeChef Starters 202</h3>
+            <p>Secured Global Rank 144 out of 2,000+ participants in CodeChef Starters 202, showcasing top-tier competitive programming skills.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="achieve-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+          <div>
+            <h3>Hacktoberfest '25 Open-Source Contributor</h3>
+            <p>Active open-source contributor at Hacktoberfest '25, contributing to multiple community-driven projects across GitHub.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="310">
+          <div class="achieve-icon"><i class="fas fa-fire" aria-hidden="true"></i></div>
+          <div>
+            <h3>1200+ Problems — 400+ Active Days</h3>
+            <p>Solved 1200+ challenges on LeetCode, Codeforces, and CodeChef with 400+ active days. Full statistics available on Codolio.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="360">
+          <div class="achieve-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
+          <div>
+            <h3>Pupil on Codeforces</h3>
+            <p>Achieved Pupil rating on Codeforces, demonstrating strong algorithmic skills through consistent participation in competitive rounds.</p>
+          </div>
+        </div>
+
+        <div class="achieve-item glass-card" data-aos="fade-up" data-aos-delay="410">
+          <div class="achieve-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+          <div>
+            <h3>3-Star Rating on CodeChef</h3>
+            <p>Earned 3-Star rating on CodeChef, showcasing consistent competitive programming performance across multiple contest cycles.</p>
+          </div>
+        </div>
+
+      </div><!-- /achieve-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       LEADERSHIP SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="leadership" class="section leadership-section" aria-label="Leadership and Volunteering">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Beyond Code</span>
+        <h2 class="section-title">Leadership &amp; <span class="gradient-text">Volunteering</span></h2>
+      </div>
+
+      <div class="leadership-grid">
+
+        <div class="lead-card glass-card" data-aos="fade-right" data-aos-delay="100">
+          <div class="lead-hd">
+            <div class="lead-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+            <div>
+              <h3>Member, ML Wing</h3>
+              <span class="lead-org">Axios Technical Society, IIIT Lucknow</span>
+              <span class="lead-period">July 2025 – Present</span>
+            </div>
+          </div>
+          <ul class="lead-points" role="list">
+            <li>Organized ML events with 150+ attendees; facilitated hands-on sessions on model building and real-world AI applications.</li>
+            <li>Led weekly workshops introducing students to core ML concepts: supervised learning, neural networks, and data preprocessing.</li>
+          </ul>
+        </div>
+
+        <div class="lead-card glass-card" data-aos="fade-left" data-aos-delay="200">
+          <div class="lead-hd">
+            <div class="lead-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
+            <div>
+              <h3>Member, NIVESH</h3>
+              <span class="lead-org">Finance Club, IIIT Lucknow</span>
+              <span class="lead-period">July 2025 – Present</span>
+            </div>
+          </div>
+          <ul class="lead-points" role="list">
+            <li>Organized workshops on stock market fundamentals for the broader IIIT Lucknow student community.</li>
+            <li>Mentored junior students on financial literacy, strengthening communication and leadership skills.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════════════════════ -->
+  <section id="contact" class="section" aria-label="Contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's talk</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-desc">Open to internship opportunities, project collaborations, and interesting conversations. Feel free to reach out!</p>
+      </div>
+
+      <div class="contact-wrap">
+
+        <!-- Left Column: Info + Socials -->
+        <div class="contact-col" data-aos="fade-right">
+
+          <div class="contact-info-card glass-card">
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+              <div>
+                <span class="contact-lbl">Email</span>
+                <a href="mailto:niteshkumawat2909@gmail.com" class="contact-val">niteshkumawat2909@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+              <div>
+                <span class="contact-lbl">Phone</span>
+                <a href="tel:+919119198451" class="contact-val">+91-9119198451</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+              <div>
+                <span class="contact-lbl">Location</span>
+                <span class="contact-val">Lucknow, India</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div>
+              <div>
+                <span class="contact-lbl">Resume</span>
+                <!-- TODO: Replace with your actual resume PDF link -->
+                <a href="#" class="contact-val" download>Download PDF</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="socials-card glass-card">
+            <h3>Find Me On</h3>
+            <div class="social-btns">
+              <!-- TODO: Replace all TODO URLs with your actual profile links -->
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-btn-item gh" aria-label="GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+              <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="social-btn-item li" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+              </a>
+              <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="social-btn-item lc" aria-label="LeetCode — Knight">
+                <i class="fas fa-code" aria-hidden="true"></i> LeetCode (Knight)
+              </a>
+              <a href="https://codeforces.com/profile/" target="_blank" rel="noopener noreferrer" class="social-btn-item cf" aria-label="Codeforces — Pupil">
+                <i class="fas fa-terminal" aria-hidden="true"></i> Codeforces (Pupil)
+              </a>
+              <a href="https://www.codechef.com/" target="_blank" rel="noopener noreferrer" class="social-btn-item cch" aria-label="CodeChef — 3 Star">
+                <i class="fas fa-utensils" aria-hidden="true"></i> CodeChef (3-Star)
+              </a>
+              <!-- TODO: Replace with your actual Codolio URL -->
+              <a href="https://codolio.com/" target="_blank" rel="noopener noreferrer" class="social-btn-item cd" aria-label="Codolio — All stats">
+                <i class="fas fa-chart-pie" aria-hidden="true"></i> Codolio (All Stats)
+              </a>
+            </div>
+          </div>
+
+        </div><!-- /contact-col -->
+
+        <!-- Right Column: Form -->
+        <div class="contact-form-card glass-card" data-aos="fade-left">
+          <h3>Send a Message</h3>
+          <!-- TODO: Connect this form to EmailJS, Formspree, or your custom backend API -->
+          <form id="contact-form" novalidate>
+            <div class="f-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="John Doe" required autocomplete="name">
+            </div>
+            <div class="f-group">
+              <label for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="john@example.com" required autocomplete="email">
+            </div>
+            <div class="f-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Internship / Collaboration">
+            </div>
+            <div class="f-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+            <p class="form-note">
+              <!-- TODO: Set up a backend (EmailJS / Formspree) for this form to actually send emails -->
+              * Backend integration pending. Reach me directly at niteshkumawat2909@gmail.com
+            </p>
+          </form>
+        </div>
+
+      </div><!-- /contact-wrap -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">NK<span class="dot">.</span></div>
+          <p>Building intelligent systems, one commit at a time.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#cp">CP</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <!-- TODO: Replace with your actual profile URLs -->
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:niteshkumawat2909@gmail.com" class="footer-social" aria-label="Email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LeetCode">
+            <i class="fas fa-code" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="footer-year"></span> <strong>Nitesh Kumawat</strong>.
+          Designed &amp; built with <span aria-label="love">&#x2764;&#xFE0F;</span> using HTML, CSS &amp; Vanilla JS.
+          &nbsp;|&nbsp; <a href="sitemap.xml">Sitemap</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- AOS Library -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Portfolio JS -->
+  <script src="js/portfolio.js"></script>
+
+</body>
+</html>
